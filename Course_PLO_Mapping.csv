@@ -19,13 +19,13 @@ CS 240,Systems Programming,Required,,P,,P,P,P,P,,,
 CS 250,Software Engineering,Required,,,P,P,P,,P,,P,
 MATH 230,Multivariable Calculus and Optimization,Required,P,,,P,P,,P,,,
 CS 260,Computer Networks,Required,,P,,P,P,P,P,P,,
-ISLM 101,Islamic Culture and Professional Values,Required,,,,,,P,,P,P,
+CS 360,Research Methods in Computing,Required,,,,P,,P,P,P,,P
 CS 310,Operating Systems,Required,,P,,P,P,,P,,,
 CS 320,Programming Language Concepts,Required,,,P,P,P,,P,,,
 CS 370,Web and Mobile Application Development,Required,,,P,P,P,,P,P,P,
 CS 340,Artificial Intelligence,Required,,,M,P,P,P,P,P,,
 CS 330,Theory of Computation,Required,P,,,P,P,,,,,
-CS 360,Research Methods in Computing,Required,,,,P,,P,P,P,,P
+ISLM 101,Islamic Culture and Professional Values,Required,,,,,,P,,P,P,
 CS 390,Cooperative Training,Required,,,,,P,P,P,P,M,P
 CS 401,Parallel and Distributed Computing,Required,,M,,M,M,,M,M,,
 CS 402,Cybersecurity Fundamentals,Required,,P,,P,P,,P,P,,

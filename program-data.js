@@ -110,30 +110,30 @@ const curriculum = {
     {
       "number": 4,
       "year": 2,
-      "title": "Algorithms and software systems",
-      "summary": "Develop algorithms, networked software, and systems code in preparation for advanced study.",
+      "title": "Algorithms, software systems and research",
+      "summary": "Develop algorithms, networks and systems code, and practise computing research methods through a small reproducible investigation.",
       "courses": [
         "CS 220",
         "CS 240",
         "CS 250",
         "MATH 230",
         "CS 260",
-        "ISLM 101"
+        "CS 360"
       ],
       "credits": 18
     },
     {
       "number": 5,
       "year": 3,
-      "title": "Theory, systems, applications and research",
-      "summary": "Study computation theory, operating systems, programming languages and AI, and build web/mobile applications and research skills before the full-time placement.",
+      "title": "Computing theory and applications",
+      "summary": "Study computation theory, operating systems, programming languages and AI, build web/mobile applications, and study Islamic culture and professional values before the full-time placement.",
       "courses": [
         "CS 310",
         "CS 320",
         "CS 370",
         "CS 340",
         "CS 330",
-        "CS 360"
+        "ISLM 101"
       ],
       "credits": 18
     },
@@ -1715,7 +1715,7 @@ const curriculum = {
       "id": "ISLM 101",
       "code": "ISLM 101",
       "title": "Islamic Culture and Professional Values",
-      "term": 4,
+      "term": 5,
       "credits": 3,
       "category": "college",
       "lecture": 3,
@@ -1785,7 +1785,7 @@ const curriculum = {
       "requirement": null,
       "resource": "Instructor-selected Islamic culture and ethics readings, discipline-specific professional codes, and case materials.",
       "name": "Islamic Culture and Professional Values",
-      "placement": "Semester 4",
+      "placement": "Semester 5",
       "anchor": "islm-101",
       "textbookStatus": "To be selected.",
       "etecTopics": [],
@@ -5557,7 +5557,7 @@ const curriculum = {
       "id": "CS 360",
       "code": "CS 360",
       "title": "Research Methods in Computing",
-      "term": 5,
+      "term": 4,
       "credits": 3,
       "category": "core",
       "lecture": 2,
@@ -5628,10 +5628,10 @@ const curriculum = {
       ],
       "profile": "project",
       "group": null,
-      "requirement": null,
+      "requirement": "Use a bounded pilot based on completed Data Structures and Probability and Statistics teaching. Coordinate submission dates with Semester 4 computing projects. Reinforce literature appraisal, evaluation, reproducibility and research ethics in Semester 5 projects, co-op and capstones.",
       "resource": "ACM Digital Library and IEEE Xplore access, Zotero, a version-controlled experiment repository, and a research ethics protocol.",
       "name": "Research Methods in Computing",
-      "placement": "Semester 5",
+      "placement": "Semester 4",
       "anchor": "cs-360",
       "etecTopics": [],
       "etecSLOs": [],
@@ -7993,15 +7993,19 @@ const curriculum = {
     {
       "course": "CS 360",
       "title": "Research Methods in Computing",
-      "decision": "Semester 5 combines literature appraisal, research questions, experimental and design methods, validity, ethics, and a small reproducible pilot. The undergraduate scope culminates in a proposal, evidence repository, and individual defense. The co-op and capstone provide later opportunities to apply the methods.",
+      "decision": "Semester 4 introduces literature appraisal, research questions, experimental and design methods, validity, ethics and a small reproducible pilot after Data Structures, Probability and Statistics, and Professional Communication. CMU places its research course in Year 3; NUS offers a selective research pathway, while MIT combines early UROP exposure with later advanced research. Fakeeh adopts earlier foundation teaching so students can apply it in Semester 5, co-op and capstones. Coordinate deadlines with Semester 4 computing projects.",
       "sources": [
         {
-          "label": "Carnegie Mellon 07-300 Research and Innovation in Computer Science",
-          "url": "https://coursecatalog.web.cmu.edu/schools-colleges/schoolofcomputerscience/courses/"
+          "label": "CMU 07-300: Year 3 research preparation",
+          "url": "https://cmu-research.github.io/07300-f26/"
         },
         {
-          "label": "NUS CS2309 CS Research Methodology in the Turing programme",
+          "label": "NUS CS2309: selective Turing research pathway",
           "url": "https://www.comp.nus.edu.sg/cug/per-cohort/cs/tp-26-27/"
+        },
+        {
+          "label": "MIT: early UROP and advanced SuperUROP",
+          "url": "https://www.eecs.mit.edu/academics/undergraduate-programs/opportunities/urop-and-superurop/"
         }
       ]
     },
@@ -8267,7 +8271,8 @@ const curriculum = {
       18
     ],
     "sequenceReview": "Theory of Computation in Semester 5; HCI in Semester 7; HCI prior or concurrent with Capstone I; introductory interface preparation retained in Semester 5 Web and Mobile Development.",
-    "evidenceReview": "WEF Future of Jobs Report 2027, published 3 December 2026; global employer outlook updated to 2027–2032. Curriculum and mappings unchanged."
+    "evidenceReview": "WEF Future of Jobs Report 2027, published 3 December 2026; global employer outlook updated to 2027–2032. Curriculum and mappings unchanged.",
+    "researchTimingReview": "Research Methods in Computing in Semester 4; Islamic Culture and Professional Values in Semester 5. Existing prerequisites, six research CLOs and all standards allocations retained. Research skills reinforced in later projects, co-op and capstones."
   },
   "etecStandard": {
     "title": "Academic Standards for Computer Science Programs",

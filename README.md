@@ -40,3 +40,7 @@ CS 330 Theory of Computation moves to Semester 5, after Algorithms. CS 350 Human
 ## Global employer evidence update 4 December 2026
 
 The rationale now cites the World Economic Forum Future of Jobs Report 2027, published 3 December 2026, for the 2027–2032 outlook. Pages 22, 35 and 43 support the jobs, skills-change and skills-growth evidence. The text distinguishes growth in digital/data roles from projected declines in web development and software testing, and connects the findings to broad CS foundations, AI, data, cybersecurity, practical work and adaptable professional skills. The Word evidence table and bibliography use the same updated reference. This is a source and rationale update; the curriculum, credits, course specifications and standards mappings are unchanged.
+
+## Research methods sequence update 4 December 2026
+
+CS 360 Research Methods in Computing is in Semester 4 and ISLM 101 Islamic Culture and Professional Values is in Semester 5. Both semesters remain at 18 credits; the program remains 130 credits. The existing research prerequisites and six CLOs are retained. Literature review, a bounded reproducible pilot, research ethics and individual defense remain assessed. Coordinate Semester 4 project deadlines and reinforce research methods in Semester 5 projects, co-op and capstones. The rationale distinguishes CMU’s Year 3 course, NUS’s selective research pathway, and MIT’s early UROP/later SuperUROP model. ETEC, ACM/IEEE and ABET coverage is unchanged.
