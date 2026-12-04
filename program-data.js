@@ -7098,11 +7098,11 @@ const curriculum = {
     },
     {
       "label": "Global employer outlook",
-      "metric": "2025–2030",
-      "finding": "The World Economic Forum survey identifies software and applications developers among the fastest-growing roles and AI, big data, networks, and cybersecurity among the fastest-growing skill areas.",
-      "decision": "Keep programming and software development central. Require AI with assessed ML foundations, cybersecurity, data engineering and cloud delivery; use Machine Learning and other electives for specialist depth.",
-      "source": "World Economic Forum Future of Jobs Report 2025",
-      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf"
+      "metric": "2027–2032",
+      "finding": "Surveyed employers place digital and data roles in 10 of the 15 fastest-growing occupations. AI, data, cybersecurity and digital literacy lead skills growth; 40% of core skills are expected to change by 2032. Web developers and software testers are projected to decline.",
+      "decision": "Retain strong CS foundations; require AI, Cybersecurity Fundamentals, Data Engineering and Cloud Computing & DevOps. Use labs, co-op and capstones to develop problem-solving, collaboration and adaptability.",
+      "source": "World Economic Forum Future of Jobs Report 2027, pp. 22, 35 and 43",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/"
     },
     {
       "label": "Fakeeh planning evidence",
@@ -8226,7 +8226,7 @@ const curriculum = {
     }
   ],
   "revision": {
-    "date": "25 November 2026",
+    "date": "4 December 2026",
     "college": "College of Business, Technology & Innovation",
     "university": "Soliman Fakeeh University",
     "collegeArabic": "كلية الأعمال والتقنية والابتكار",
@@ -8266,7 +8266,8 @@ const curriculum = {
       18,
       18
     ],
-    "sequenceReview": "Theory of Computation in Semester 5; HCI in Semester 7; HCI prior or concurrent with Capstone I; introductory interface preparation retained in Semester 5 Web and Mobile Development."
+    "sequenceReview": "Theory of Computation in Semester 5; HCI in Semester 7; HCI prior or concurrent with Capstone I; introductory interface preparation retained in Semester 5 Web and Mobile Development.",
+    "evidenceReview": "WEF Future of Jobs Report 2027, published 3 December 2026; global employer outlook updated to 2027–2032. Curriculum and mappings unchanged."
   },
   "etecStandard": {
     "title": "Academic Standards for Computer Science Programs",

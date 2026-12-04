@@ -2,7 +2,7 @@
 
 College of Business, Technology & Innovation, Soliman Fakeeh University
 
-Website revision: 26 November 2026
+Website revision: 4 December 2026
 CS curriculum revision: 25 November 2026
 
 ## Upload to GitHub Pages
@@ -36,3 +36,7 @@ The curriculum-review.html page records the change and requirements review. The 
 ## Course sequence update 25 November 2026
 
 CS 330 Theory of Computation moves to Semester 5, after Algorithms. CS 350 Human–Computer Interaction moves to Semester 7. CS 370 no longer requires prior or concurrent HCI; its existing interface-design and accessibility instruction supports the application project. CS 410 requires prior or concurrent CS 350, with relevant HCI teaching coordinated with project milestones. The course catalogue, prerequisite diagram, program specification and mapping order reflect the swap. All credit totals, 56 course CLO sets, 19 electives, ETEC coverage and ACM/IEEE CS Core allocations are unchanged.
+
+## Global employer evidence update 4 December 2026
+
+The rationale now cites the World Economic Forum Future of Jobs Report 2027, published 3 December 2026, for the 2027–2032 outlook. Pages 22, 35 and 43 support the jobs, skills-change and skills-growth evidence. The text distinguishes growth in digital/data roles from projected declines in web development and software testing, and connects the findings to broad CS foundations, AI, data, cybersecurity, practical work and adaptable professional skills. The Word evidence table and bibliography use the same updated reference. This is a source and rationale update; the curriculum, credits, course specifications and standards mappings are unchanged.
