@@ -1,0 +1,98 @@
+﻿Unit,Version 2.1 page,SLO,Specific learning outcome,Required course,CLO number,Assessment evidence
+EKU 1,9,1,Analyze discrete mathematical structures to solve computing-related problems.,CS 103,1,Proof of algorithm correctness and a counting problem
+EKU 1,9,2,Apply logic and proof techniques to validate the correctness of algorithms,CS 103,4,Proof of algorithm correctness and a counting problem
+EKU 1,9,3,Analyze the properties of infinite series expansions related to function approximation.,MATH 101,5,Taylor approximation with error bounds
+EKU 1,9,4,Calculate partial derivatives and use optimization methods for gradient-based learning.,MATH 230,"2,5",Gradient-based optimization notebook
+EKU 1,9,5,Perform matrix operations and solve systems of linear equations.,MATH 120,2,Matrix model and solution check
+EKU 1,9,6,Apply counting techniques to compute probabilities for discrete scenarios.,STAT 220,2,Inference report with intervals and a test of dependence
+EKU 1,9,7,Formulate probabilistic models for solving problems involving uncertainty and dependence.,STAT 220,5,Inference report with intervals and a test of dependence
+EKU 1,9,8,Apply hypothesis testing and confidence intervals to draw rigorous inferences about data populations.,STAT 220,6,Inference report with intervals and a test of dependence
+1.1,11,1,"Classify the components, elements, operations, and impact of IS.",IS 101,1,"Order workflow, information audit and prototype"
+1.1,11,2,"Interpret the dimensions, characteristics, and value of quality information.",IS 101,2,"Order workflow, information audit and prototype"
+1.1,11,3,"Explain the roles, responsibilities, and characteristics of the IS professional.",IS 101,3,"Order workflow, information audit and prototype"
+1.1,11,4,Recommend techniques for using information and knowledge for business decision-making and strategic value.,IS 101,4,"Order workflow, information audit and prototype"
+1.1,11,5,"Analyze common business problems based on different components, elements, types, and levels of information systems.",IS 101,5,"Order workflow, information audit and prototype"
+1.1,11,6,Critique enterprise systems for a given business problem and process.,IS 330,2,"ERP demonstration, architecture map, interface test and change plan"
+1.1,11,7,Identify techniques for transmitting and securing information in an organization.,IS 101,6,"Order workflow, information audit and prototype"
+1.1,11,8,"Solve basic computational problems using IS development with appropriate methodologies, software tools, and innovative methods for improving processes and organizational change.",IS 101,7,"Order workflow, information audit and prototype"
+2.1,13,1,"Formulate queries in relational models using SQL commands to retrieve, manipulate, and manage data effectively.",CS 230,3,"SQL schema, stored function, trigger, roles, concurrency test and document model"
+2.1,13,2,"Design relational databases to meet specific requirements, ensuring normalization and integrity constraints.",CS 230,"5,7","SQL schema, stored function, trigger, roles, concurrency test and document model"
+2.1,13,3,Develop database systems using advanced techniques such as functions and triggers.,CS 230,3,"SQL schema, stored function, trigger, roles, concurrency test and document model"
+2.1,13,4,Implement security measures to protect databases against unauthorized access and threats.,CS 230,8,"SQL schema, stored function, trigger, roles, concurrency test and document model"
+2.1,13,5,Compare the tradeoffs of different concurrency control mechanisms.,CS 230,7,"SQL schema, stored function, trigger, roles, concurrency test and document model"
+2.1,13,6,Develop non-relational data models for specific application needs.,CS 230,"4,6","SQL schema, stored function, trigger, roles, concurrency test and document model"
+2.2,15,1,Apply the principles of computational thinking to learn data science.,IS 320,1,"Reproducible notebook, dashboard and decision brief"
+2.2,15,2,Express a business problem as a data problem.,IS 320,2,"Reproducible notebook, dashboard and decision brief"
+2.2,15,3,Perform exploratory data analysis from inception to the value proposition.,IS 320,3,"Reproducible notebook, dashboard and decision brief"
+2.2,15,4,"Explain the core principles behind various analytics tasks such as classification, clustering, optimization, and recommendation.",IS 320,4,"Reproducible notebook, dashboard and decision brief"
+2.2,15,5,Demonstrate the use of big data tools on real-world case studies.,IS 320,5,"Reproducible notebook, dashboard and decision brief"
+2.2,15,6,Explain the fundamentals of human perception and vision.,IS 320,6,"Reproducible notebook, dashboard and decision brief"
+2.2,15,7,"Present information in an understandable, efficient, effective, and aesthetic manner, for the purposes of explaining ideas and analyzing data.",IS 320,7,"Reproducible notebook, dashboard and decision brief"
+2.2,15,8,"Use data analytics tools such as Hadoop, R, or Python to perform basic data manipulation to produce graphics.",IS 320,8,"Reproducible notebook, dashboard and decision brief"
+3.1,17,1,Apply key IT infrastructure concepts to design and manage IT infrastructures that meet organizational needs.,IS 220,1,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,2,Design effective IT infrastructure solutions using principles of layered network architectures.,IS 220,2,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,3,Evaluate IT infrastructure solutions utilizing client/server and network hardware (including wireless and wired).,IS 220,3,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,4,Discuss the principles of network software and configuration.,IS 220,4,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,5,Contrast different network protocols and their configurations.,IS 220,5,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,6,Apply network security principles to design and manage secure IT infrastructures.,IS 220,6,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,7,Examine and critique IT infrastructure for organizations.,IS 220,7,"Configured branch lab, capacity estimate and recovery test"
+3.1,17,8,Critique IT server architecture (both physical and cloud-based).,IS 215,8,"Individual lab report comparing two server configurations for a simulated hospital scheduling system, with performance traces and an oral defense"
+3.1,17,9,Discuss concepts of enterprise architecture.,IS 330,7,"ERP demonstration, architecture map, interface test and change plan"
+3.2,19,1,Explain the purpose of cryptography in data communications.,IS 310,1,Access review and prioritized control plan
+3.2,19,2,"Apply authentication, authorization, access control, and data integrity concepts to enhance data security.",IS 310,2,Access review and prioritized control plan
+3.2,19,3,Design secure software to meet important security requirements.,IS 310,3,Access review and prioritized control plan
+3.2,19,4,"Use the concepts of identification, authentication, and access authorization in the context of protecting people and devices.",IS 310,4,Access review and prioritized control plan
+3.2,19,5,Discuss the importance of social media privacy and security.,IS 310,5,Access review and prioritized control plan
+3.2,19,6,Apply cyber attack prevention strategies and methods to mitigate their harmful effects.,IS 310,6,Access review and prioritized control plan
+3.2,19,7,"Apply risk management techniques to identify, assess and prioritize risk factors for information assets.",IS 310,7,Access review and prioritized control plan
+3.2,19,8,"Apply security laws, regulations, and standards that govern organizational operations.",IS 310,8,Access review and prioritized control plan
+4.1,21,1,"Explain the concepts and processes of systems development, including design, implementation, and evaluation.",IS 210,1,"Team requirements review, individual model and vendor evaluation"
+4.1,21,2,Demonstrate the SDLC phases and activities.,IS 210,2,"Team requirements review, individual model and vendor evaluation"
+4.1,21,3,"Identify SDLC models (Agile, Waterfall, V-shaped, iterative, spiral, etc.) that are suitable for specific system development cases.",IS 210,3,"Team requirements review, individual model and vendor evaluation"
+4.1,21,4,Work effectively in a team environment,IS 210,4,"Team requirements review, individual model and vendor evaluation"
+4.1,21,5,"Apply data modeling techniques to design, analyze, and optimize data structures.",IS 210,5,"Team requirements review, individual model and vendor evaluation"
+4.1,21,6,Describe the role and responsibilities of the participants in the SDLC.,IS 210,4,"Team requirements review, individual model and vendor evaluation"
+4.1,21,7,Identify common causes of project failure and methods to avoid them.,IS 210,6,"Team requirements review, individual model and vendor evaluation"
+4.1,21,8,Apply enterprise architecture concepts related to SDLC phases.,IS 210,7,"Team requirements review, individual model and vendor evaluation"
+4.2,23,1,Apply data storage strategies using primitive data types in a computer’s volatile memory.,CS 101,3,Individually tested Python program and trace of variables in memory
+4.2,23,2,"Apply data transformations using arithmetic, assignment, and transpositional operators.",CS 101,3,Individually tested Python program and trace of variables in memory
+4.2,23,3,Write predicate expressions using relational and logical operators.,CS 101,3,Individually tested Python program and trace of variables in memory
+4.2,23,4,"Express algorithmic problem-solving using sequence, selection, and repetition structures.",CS 101,3,Individually tested Python program and trace of variables in memory
+4.2,23,5,"Modularize a program’s algorithmic and operating capabilities using functions, methods, subroutines, or similar organizing structures.",CS 101,3,Individually tested Python program and trace of variables in memory
+4.2,23,6,Apply appropriate linear and non-linear data structures to maintain and manage related data sets in non-volatile memory.,CS 201,"2,6",Persistent collection and tree with performance analysis
+4.2,23,7,"Utilize object-oriented concepts in the organization, structuring and implementing behavior and concept management programs.",CS 102,2,"Object model, persistent data and unit tests"
+4.3,25,1,Conduct a systematic requirements analysis to determine the basic facts used to organize the application of programming effort to solve a problem or reach a goal.,IS 230,1,"Tested release, dependency register, user review and maintenance log"
+4.3,25,2,Formalize and communicate requirements comprehensibly for all stakeholders that will determine the success of the software system.,IS 230,2,"Tested release, dependency register, user review and maintenance log"
+4.3,25,3,Specify the software system architecture such that the principal components and dependencies of the system are visible and comprehensible for all involved in shaping the materials of design and construction.,IS 230,3,"Tested release, dependency register, user review and maintenance log"
+4.3,25,4,Identify the lateral components and libraries on which the designed and developed system will depend.,IS 230,4,"Tested release, dependency register, user review and maintenance log"
+4.3,25,5,Develop the programming code implementation that realizes the system architecture and design.,IS 230,5,"Tested release, dependency register, user review and maintenance log"
+4.3,25,6,"Test all developed programming code components to ensure fidelity, consistency, and fit.",IS 230,6,"Tested release, dependency register, user review and maintenance log"
+4.3,25,7,Maintain software throughout deployment and utilization to accommodate extant or new intentions and requirements and ensure the intended purpose is well functioning.,IS 230,7,"Tested release, dependency register, user review and maintenance log"
+4.3,25,8,"Adopt an appropriate software systems process methodology so that people, resources, design requirements, and other dynamic considerations allow for correctness and utility.",IS 230,8,"Tested release, dependency register, user review and maintenance log"
+4.3,26,9,"Develop appropriate dialogue among stakeholders to ensure communication and information transparency, maintaining the viability of the software system.",IS 230,8,"Tested release, dependency register, user review and maintenance log"
+5.1,27,1,Demonstrate ethical behavior during data collection.,IS 240,1,Individual privacy and AI impact review with a public explanation
+5.1,27,2,Identify the moral issues that surround the storage and usage of data.,IS 240,2,Individual privacy and AI impact review with a public explanation
+5.1,27,3,Compare ethical philosophies and their practical application.,IS 240,3,Individual privacy and AI impact review with a public explanation
+5.1,27,4,Evaluate ethical codes of practice and their implications for society.,IS 240,4,Individual privacy and AI impact review with a public explanation
+5.1,27,5,Identify aspects of sustainability and adaptive systems and data.,IS 240,5,Individual privacy and AI impact review with a public explanation
+5.1,27,6,Categorize ethical stakeholders and their importance to information systems.,IS 240,6,Individual privacy and AI impact review with a public explanation
+5.1,27,7,"Apply sustainable processes, actions, and performance to support individuals, organizations, and society.",IS 240,7,Individual privacy and AI impact review with a public explanation
+5.2,29,1,Design and manage an effective IS organization by applying professional managerial skills.,IS 420,1,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,2,Apply operational efficiency and effectiveness in the service delivery of organizational information.,IS 420,2,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,3,Implement strategic plans and manage the information resources in coordination with line management.,IS 420,3,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,4,"Develop the oversight mechanisms by which an organization evaluates, directs, and monitors organizational information technology and manages decision-making processes.",IS 420,4,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,5,"Evaluate organizational information systems compliance with policies, applicable laws, and regulations.",IS 420,5,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,6,Manage organizational risk and develop risk mitigation plans.,IS 420,6,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,7,Develop IT procurement policies that can be used to negotiate IT contracts.,IS 420,7,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,8,"Develop plans for workforce development, training, talent acquisition, and employee retention.",IS 420,1,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,9,"Apply leading service management frameworks, such as ITIL and CMMI.",IS 420,2,"Service dashboard, sourcing agreement, staffing plan and governance review"
+5.2,29,10,"Identify commonly used governance frameworks, such as COBIT and TOGAF, to align information systems with organizational requirements.",IS 420,4,"Service dashboard, sourcing agreement, staffing plan and governance review"
+6.1,31,1,Identify an appropriate project management methodology based on project characteristics.,IS 315,1,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,31,2,"Use integration and scope management tools, techniques, and processes in IS project management.",IS 315,2,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,31,3,"Develop estimates, time tracking, and cost tracking using appropriate tools, techniques, and processes.",IS 315,3,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,31,4,Utilize the change control process to maintain and control quality and manage project performance.,IS 315,4,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,31,5,"Implement human resource management tools, techniques, and processes.",IS 315,5,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,32,6,Implement a communication management plan to manage stakeholders within the phases of a project.,IS 315,6,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,32,7,"Predict and manage project risk through the use of tools, techniques, and processes.",IS 315,7,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,32,8,Apply agile project management principles and methods in practice.,IS 315,8,"Project baseline, cost variance analysis, sprint review and closure report"
+6.1,32,9,"Apply the scrum process, including roles, ceremonies, and artifacts, to deliver projects iteratively.",IS 315,8,"Project baseline, cost variance analysis, sprint review and closure report"

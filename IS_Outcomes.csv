@@ -1,0 +1,12 @@
+﻿Program outcome,Statement,ETEC KLO,ABET SO,Direct assessments,Evidence
+K1,"Model an organizational problem using computing, mathematics, science and business knowledge.",1,1,"IS 101, MATH 310","Decision model, sensitivity analysis and allocation memo"
+S1,"Investigate a complex problem using research, data and defensible reasoning.",2,1,"CS 360, STAT 330",Research pilot and reproducible A/B test with effect estimates
+S2,"Design, build and evaluate an inclusive system against requirements, risks, total cost and environmental constraints.",3,2,"IS 230, IS 411",Tested release and acceptance results
+S3,"Select and critique modern tools for analytics, forecasting and integration.",4,"1, 2","IS 320, IS 411",Decision dashboard and integration test
+V1,Lead or contribute to a diverse team and document individual accountability.,5,5,"IS 390, IS 411",Supervisor observation and contribution review
+V2,"Manage delivery, scope, staffing, financial viability and risk.",6,"5, 6","IS 315, IS 410",Project variance report and budget defense
+S4,Communicate a technical decision to professional and public audiences.,7,3,"COMM 101, IS 411",Professional briefing and individual defense
+V3,"Assess effects on people, safety, governance, sustainability and society.",8,4,"IS 240, IS 440",Social impact assessment and pilot decision
+V4,"Make accountable legal and ethical decisions about data, systems and AI.",9,4,"IS 310, IS 440",Control review and documented AI safeguards
+K2 / V5,Identify knowledge gaps and independently evaluate emerging practices.,10,"4, 6","CS 360, IS 390",Literature review and demonstrated learning plan
+S5,"Deliver, operate and improve a system in a business environment.","3, 4, 6",6,"IS 330, IS 411",ERP reconciliation and live service handover

@@ -1,0 +1,10 @@
+﻿Semester,Course,Title,Credits,Role,Assessment
+1,MATH 101,Calculus I,4,Mathematical foundations,Taylor approximation with error bounds
+1,CS 103,Discrete Structures,3,Mathematical foundations,Proof of algorithm correctness and a counting problem
+2,MATH 120,Linear Algebra,3,Mathematical foundations,Matrix model and solution check
+2,STAT 220,Probability and Statistics,4,Mathematical foundations,Inference report with intervals and a test of dependence
+3,MATH 230,Multivariable Calculus and Optimization,3,Mathematical foundations,Gradient-based optimization notebook
+4,MATH 310,Decision Modelling & Management Science,3,Applied quantitative methods,"Individual written exam without software on formulation, optimality and sensitivity 35%, optimization and queue simulation labs 30%, model and decision memo 25%, individual defense 10%"
+5,STAT 330,Experimental Design and A/B Testing,3,Applied quantitative methods,"Experiment protocol and power calculation 25%, simulation lab 20%, individual inference exam 30%, reproducible analysis and decision memo 25%"
+5,STAT 320,Applied Regression and Forecasting,3,Applied quantitative methods,Forecast against a seasonal baseline on held-out periods
+8,BIO 101,Biology for Digital Health with Laboratory,4,Laboratory science,Controlled experiment and individual laboratory report

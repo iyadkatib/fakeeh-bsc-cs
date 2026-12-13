@@ -1,0 +1,41 @@
+﻿Semester,Code,Course,Credits,Category,Prerequisites,Delivery
+1,CS 101,Programming I,4,CS foundations,None,3 lecture / 2 practical hours weekly
+1,ENG 101,Technical English for Computing,3,Computing English and research,None,3 lecture / 0 practical hours weekly
+1,IS 101,Foundations of Information Systems,3,IS core,None,2 lecture / 2 practical hours weekly
+1,MATH 101,Calculus I,4,Mathematics and statistics,None,4 lecture / 0 practical hours weekly
+1,CS 103,Discrete Structures,3,Mathematics and statistics,None,3 lecture / 0 practical hours weekly
+2,CS 102,Programming II,3,CS foundations,CS 101,2 lecture / 2 practical hours weekly
+2,COMM 101,Professional Communication & Presentation,3,College requirements,ENG 101,3 lecture / 0 practical hours weekly
+2,MGMT 101,Management & Organizations,4,Business environment,None,36 contact hours in the Business portfolio
+2,MATH 120,Linear Algebra,3,Mathematics and statistics,None,3 lecture / 0 practical hours weekly
+2,STAT 220,Probability and Statistics,4,Mathematics and statistics,"MATH 101, CS 103",3 lecture / 2 practical hours weekly
+3,CS 201,Data Structures,3,CS foundations,"CS 102, CS 103",2 lecture / 2 practical hours weekly
+3,CS 230,Database Systems,3,CS foundations,CS 102,2 lecture / 2 practical hours weekly
+3,IS 210,"Systems Analysis, Design & Acquisition",3,IS core,"IS 101, MGMT 101, CS 102",2 lecture / 2 practical hours weekly
+3,IS 215,Computer Organization and Operating Systems,3,IS core,CS 102,2 lecture / 2 practical hours weekly
+3,MATH 230,Multivariable Calculus and Optimization,3,Mathematics and statistics,"MATH 101, MATH 120",3 lecture / 0 practical hours weekly
+3,ARAB 101,Arabic Language,3,College requirements,None,3 lecture / 0 practical hours weekly
+4,CS 360,Research Methods in Computing,3,Computing English and research,"CS 201, STAT 220, COMM 101",2 lecture / 2 practical hours weekly
+4,IS 220,IT Infrastructure and Cloud Services,3,IS core,"IS 215, IS 101",2 lecture / 2 practical hours weekly
+4,IS 230,Business Application Development,3,IS core,"IS 210, CS 201, CS 230",2 lecture / 2 practical hours weekly
+4,OPS 201,Operations & Supply Chain Management,3,Business environment,MGMT 101,36 contact hours in the Business portfolio
+4,MATH 310,Decision Modelling & Management Science,3,Mathematics and statistics,"MATH 120, MATH 230 + prior or concurrent OPS 201",2 lecture / 2 practical hours weekly
+4,ISLM 101,Islamic Culture and Professional Values,3,College requirements,None,3 lecture / 0 practical hours weekly
+5,IS 310,Information Security and Risk,3,IS core,"IS 220, IS 230",2 lecture / 2 practical hours weekly
+5,IS 320,Business Intelligence and Analytics,3,IS core,"CS 230, STAT 220",2 lecture / 2 practical hours weekly
+5,IS 240,"IS Ethics, Privacy and Society",2,IS core,"IS 101, CS 360",2 seminar hours weekly
+5,STAT 330,Experimental Design and A/B Testing,3,Mathematics and statistics,"STAT 220, CS 360",2 lecture / 2 practical hours weekly
+5,STAT 320,Applied Regression and Forecasting,3,Mathematics and statistics,"STAT 220, MATH 120",2 lecture / 2 practical hours weekly
+5,ACCT 101,Financial Accounting,3,Business environment,None,36 contact hours in the Business portfolio
+6,IS 390,Cooperative Training,9,Cooperative training,All 87 credits from semesters 1–5,"24 weeks full-time, including summer"
+7,IS 410,Capstone Project I,3,Capstone projects,"IS 390, IS 320, IS 230, CS 360 + concurrent IS 315",Supervised project studio
+7,IS 315,IS Project Management,3,IS core,"IS 210, IS 230, ACCT 101",2 lecture / 2 practical hours weekly
+7,IS 330,Enterprise Systems and Business Processes,3,IS core,"OPS 201, ACCT 101, IS 210, CS 230",2 lecture / 2 practical hours weekly
+7,FIN 301,Principles of Finance,3,Business environment,ACCT 101,36 contact hours in the Business portfolio
+7,IS 440,Applied AI for Information Systems,3,IS core,"IS 320, IS 240, IS 310, STAT 320, IS 230",2 lecture / 2 practical hours weekly
+7,,IS elective I,3,IS electives,Choose an eligible IS course,See elective catalogue
+8,IS 411,Capstone Project II,3,Capstone projects,IS 410,Supervised project studio
+8,IS 420,"IS Strategy, Governance and Service Management",3,IS core,"IS 390, IS 310, IS 315",2 lecture / 2 practical hours weekly
+8,BIO 101,Biology for Digital Health with Laboratory,4,Basic science,None,3 lecture / 2 practical hours weekly
+8,,IS elective II,3,IS electives,Choose a different IS course,See elective catalogue
+8,,Business elective,3,Business elective,Choose one business option,See elective catalogue

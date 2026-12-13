@@ -1,0 +1,43 @@
+﻿Unit,Version 2.1 page,Number,Topic,Required courses
+EKU 1,9,1,Discrete Mathematics,CS 103
+EKU 1,9,2,Calculus,"MATH 101, MATH 230"
+EKU 1,9,3,Linear Algebra,MATH 120
+EKU 1,9,4,Probability Theory,STAT 220
+EKU 1,9,5,Statistical Inference and Modeling,"STAT 220, STAT 320, STAT 330"
+1.1,11,1,Fundamentals of IS and quality information.,IS 101
+1.1,11,2,IS roles and business decision-making.,IS 101
+1.1,11,3,IS solutions and enterprise systems.,"IS 101, IS 330"
+1.1,11,4,"IS security, development, and innovation.","IS 101, IS 310"
+2.1,13,1,Relational databases and querying.,CS 230
+2.1,13,2,Programming and securing databases.,CS 230
+2.1,13,3,Concurrency and non-relational models.,CS 230
+2.2,15,1,Principles of computational thinking and data science.,IS 320
+2.2,15,2,Data analysis and visualization techniques.,IS 320
+2.2,15,3,Big data tools and relational operations.,IS 320
+2.2,15,4,Human perception and aesthetics in data representation.,IS 320
+3.1,17,1,IT infrastructure design and architecture.,"IS 215, IS 220, IS 330"
+3.1,17,2,Network principles and configuration.,IS 220
+3.1,17,3,Security and organizational IT infrastructure.,IS 220
+3.2,19,1,Data security and cryptography.,IS 310
+3.2,19,2,Human and organizational security.,IS 310
+3.2,19,3,"Cybersecurity threats, laws, and standards.",IS 310
+4.1,21,1,Systems development and lifecycle models.,IS 210
+4.1,21,2,"Teamwork, roles, and project success.",IS 210
+4.1,21,3,Modeling and design techniques in SDLC.,IS 210
+4.2,23,1,Foundations of data and programming.,CS 101
+4.2,23,2,Algorithmic problem-solving and program design.,CS 101
+4.2,23,3,Data structures and object-oriented programming.,"CS 102, CS 201"
+4.3,25,1,"Requirements, design, and software architecture.",IS 230
+4.3,25,2,"Programming, implementation, and testing.",IS 230
+4.3,25,3,Application deployment and process methodologies.,IS 230
+5.1,27,1,Ethical principles and decision-making in IS.,IS 240
+5.1,27,2,Sustainability and responsible IS practices.,IS 240
+5.1,27,3,Data management and stakeholder responsibility.,IS 240
+5.2,29,1,Professional IS management and operational efficiency.,IS 420
+5.2,29,2,Strategic IS planning and alignment with organizational goals.,IS 420
+5.2,29,3,"Governance, risk, and compliance in IS management.",IS 420
+5.2,29,4,"Workforce development, service management, and governance frameworks.",IS 420
+6.1,31,1,Fundamentals of project management and lifecycles.,IS 315
+6.1,31,2,Core project management functions and tools.,IS 315
+6.1,31,3,"Team, communication, and stakeholder management.",IS 315
+6.1,31,4,Agile and scrum methodologies in IS projects.,IS 315

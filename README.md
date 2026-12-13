@@ -2,7 +2,7 @@
 
 College of Business, Technology & Innovation, Soliman Fakeeh University
 
-Website revision: 4 December 2026
+Website revision: 13 December 2026
 CS curriculum revision: 25 November 2026
 
 ## Upload to GitHub Pages
@@ -14,12 +14,15 @@ Extract this ZIP and upload **all its contents** to the existing GitHub reposito
 - `index.html`: college programs home, with four selectable programs.
 - `computer-science.html`: the complete existing Computer Science program.
 - `cybersecurity.html`: Under development.
-- `information-systems.html`: Under development.
+- `information-systems.html`: proposed IS degree with course catalogue, standards, benchmarks and downloadable program guide.
 - `health-informatics.html`: Under development.
 
 Each program links back to the programs home. Existing CS section URLs such as `index.html#study` continue to open the matching section in `computer-science.html`. CS course specifications, ETEC coverage, curriculum review, mapping files and download filenames retain their existing addresses. The CS curriculum data and Word specification are unchanged by this website navigation update.
 
-## Current curriculum
+## Information Systems
+The IS draft uses ETEC Information Systems Version 2.1. Upload information-systems.html, is-courses.html, is.css, is.js, the IS PDF and all IS_ CSVs together with the home page and the existing files. Test both degree links after upload. No build step or external dependencies are needed.
+ 
+## Computer Science curriculum
 
 130 credits, four years and eight regular semesters. Semester totals: 17, 16, 16, 18, 18, 9, 18, 18. College Requirements: 9; Department Requirements: 36; required CS core: 61; technical electives: 9; capstones: 6; co-op: 9.
 
@@ -44,3 +47,6 @@ The rationale now cites the World Economic Forum Future of Jobs Report 2027, pub
 ## Research methods sequence update 4 December 2026
 
 CS 360 Research Methods in Computing is in Semester 4 and ISLM 101 Islamic Culture and Professional Values is in Semester 5. Both semesters remain at 18 credits; the program remains 130 credits. The existing research prerequisites and six CLOs are retained. Literature review, a bounded reproducible pilot, research ethics and individual defense remain assessed. Coordinate Semester 4 project deadlines and reinforce research methods in Semester 5 projects, co-op and capstones. The rationale distinguishes CMU’s Year 3 course, NUS’s selective research pathway, and MIT’s early UROP/later SuperUROP model. ETEC, ACM/IEEE and ABET coverage is unchanged.
+
+## Information Systems · 13 December 2026
+Decision Modelling & Management Science uses provisional code MATH 310 pending agreement on a shared code. STAT 330 replaces MATH 320 in Semester 5. ARAB 101 is in Semester 3. OPS 201 is in Semester 4, before or concurrent with MATH 310. Business Intelligence and Digital Transformation. 130 credits with 87 before placement. Two different IS electives and one business elective. Replace the home page, both IS pages, IS guide, and all IS_ CSV files together.

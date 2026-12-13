@@ -1,0 +1,58 @@
+.ispec,.iterm,.ioption,.icards article,.ifold,.itbl{border:1px solid var(--line);background:white;border-radius:15px;min-width:0}
+.icards,.igrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.igrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.icards article,.ioption,.ispec{padding:21px}
+.icards article{border-top:4px solid #008596}
+.icards article:nth-child(3n+2){border-top-color:#36659b}
+.icards article:nth-child(3n){border-top-color:#973757}
+.icards h3,.iterm h3{font-size:1.13rem;line-height:1.3;margin-bottom:8px}
+.icards p:not(.label),.ioption p,.ifold p,.ibody p,.ibody li,.ifold li{font-size:.92rem;color:var(--muted);line-height:1.57}
+.icards h4,.ibody h4{font-size:.86rem;margin:12px 0 2px;color:#175261}
+.ibench h3{margin-top:6px}
+.ibench article>a{font-size:.82rem;display:inline-block;margin-top:15px;font-weight:700}
+.inote{font-size:.82rem;color:var(--muted);margin:15px 0;line-height:1.8}
+.crs{text-decoration:none;color:var(--ink)}
+.crs b{font-size:.85rem;color:var(--teal);text-decoration:underline;white-space:nowrap;font-weight:750}
+.crs:hover,.iterm>div:hover{background:var(--light)}
+.iyears{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 18px}
+.iyears button,.dialog-top #prev{border:1px solid var(--line);padding:7px 15px;font-size:.86rem;font-weight:bold;border-radius:10px;color:var(--teal);background:white}
+.iyears button[aria-pressed=true]{background:var(--teal);color:white}
+.iterm{overflow:hidden}
+.iterm h3,.iterm>div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.iterm h3{background:var(--deep);color:white;padding:15px 18px;margin:0}
+.iterm h3 span{font-size:.88rem;color:#c7eff5}
+.iterm>div{border-bottom:1px solid #e3ebec;margin:0 15px;font-size:.92rem}
+.iterm>div>a{padding:9px 0;flex:1}
+.iterm .crs b{display:inline-block;min-width:92px}
+.iterm>div strong{font-variant-numeric:tabular-nums;color:#315562}
+.iterm p{padding:0 18px 18px;max-width:46ch;color:var(--muted)}
+.iterm .icoop{font-size:1.65rem;font-weight:bold;margin-top:22px;padding-bottom:3px;color:var(--teal)}
+.ifold{margin:12px 0}
+.ifold summary{padding:16px 18px;font-weight:740;color:var(--deep)}
+.ifold[open]>summary{color:var(--teal)}
+.ifold>div{padding:0 18px 14px}
+.ifold p{margin:7px 0}
+.itbl{overflow:auto;margin:12px 0}
+.itbl td:first-child{font-weight:650}
+.itbl table{min-width:560px}
+.itbl td{min-width:72px}
+.itbl tr:nth-child(even){background:#f3f8fa}
+.itbl td:not(:last-child){padding-right:16px}
+.idown{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.88rem;margin:18px 0 45px}
+.ispec{max-width:900px;scroll-margin-top:15px;margin-top:16px}
+.ispec:target{border:2px solid var(--teal)}
+.isearch{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.89rem;font-weight:650}
+.isearch input{font:inherit;border:1px solid #9dbbc0;border-radius:7px;padding:9px;max-width:100%}
+.ibody h2{font-size:1.47rem;line-height:1.2;margin:6px 0 9px}
+.ibody h3{font-size:1rem;margin:14px 0 3px}
+.ibody ol{padding-left:24px;margin:5px 0}
+.ibody li.ihigh,.islo p,.islo h4,.islo h3{color:#603b79}
+.islo{background:#f6f1fa;border-left:3px solid #755390;padding:12px;margin-top:15px}
+.islo p{font-size:.84rem;margin:3px 0}
+.islo h3{margin:0}
+.dialog-top{position:sticky;top:-17px;padding:8px 0;background:#fff;border-bottom:1px solid var(--line);margin-bottom:12px;font-size:.86rem}
+.dialog-top #prev{padding:6px}
+.hero-grid>*{min-width:0}
+@media(max-width:900px){.icards{grid-template-columns:1fr 1fr}.ibr{display:none}.hero-grid{grid-template-columns:1fr}.igrid{grid-template-columns:1fr}}
+@media(max-width:640px){.icards,.dialog-facts{grid-template-columns:1fr}.hero h1{font-size:clamp(2.3rem,11vw,3.8rem)}.iterm .crs b{display:block}.ifold>div{padding:0 9px 9px}.ifold summary{padding:12px}.ispec{padding:14px}.hero-plan-top{flex-wrap:wrap}.dialog-top{font-size:.77rem}dialog{padding:12px}.dialog-top #prev{font-size:.75rem}.iyears button{padding:7px 10px}}
+@media print{.iyears,.isearch,.dialog-top{display:none}.iterm,.icards article,.ioption{break-inside:avoid}.ispec{break-before:page}.itbl table{min-width:0}.itbl{overflow:visible}.itbl td{min-width:0}.section{margin-top:20px}}
