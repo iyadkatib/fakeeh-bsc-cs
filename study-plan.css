@@ -1,0 +1,26 @@
+.igrid{display:grid;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.iterm{border:1px solid var(--line);background:white;border-radius:15px;min-width:0;break-inside:avoid}
+.iterm h3{font-size:1.13rem;line-height:1.3}
+.iterm .crs{min-width:0;overflow-wrap:anywhere}
+.iterm[hidden]{display:none}
+.iyears button:hover{border-color:var(--teal)}
+.crs{text-decoration:none;color:var(--ink)}
+.crs b{font-size:.85rem;color:var(--teal);text-decoration:underline;white-space:nowrap;font-weight:750}
+.crs:hover,.iterm>div:hover{background:var(--light)}
+.iyears{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 18px}
+.iyears button{border:1px solid var(--line);padding:7px 15px;font-size:.86rem;font-weight:bold;border-radius:10px;color:var(--teal);background:white}
+.iyears button[aria-pressed=true]{background:var(--teal);color:white}
+.iterm{overflow:hidden}
+.iterm h3,.iterm>div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.iterm h3{background:var(--deep);color:white;padding:15px 18px;margin:0}
+.iterm h3 span{font-size:.88rem;color:#c7eff5}
+.iterm>div{border-bottom:1px solid #e3ebec;margin:0 15px;font-size:.92rem}
+.iterm>div>a{padding:9px 0;flex:1}
+.iterm .crs b{display:inline-block;min-width:92px}
+.iterm>div strong{font-variant-numeric:tabular-nums;color:#315562}
+.iterm p{padding:0 18px 18px;max-width:46ch;color:var(--muted)}
+.iterm .icoop{font-size:1.65rem;font-weight:bold;margin-top:22px;padding-bottom:3px;color:var(--teal)}
+#full-plan{margin-bottom:20px}
+@media(max-width:900px){.igrid{grid-template-columns:1fr}}
+@media(max-width:640px){.iterm .crs b{display:block}.iyears button{padding:7px 10px}}
+@media print{.iyears{display:none}.iterm[hidden]{display:block}}

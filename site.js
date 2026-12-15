@@ -207,65 +207,12 @@ document.querySelectorAll("[data-courses]").forEach((target) => {
   target.append(...target.dataset.courses.split("|").map((code) => courseLink(code, code)));
 });
 
-const yearList = byId("year-list");
-const semesterList = byId("semester-list");
-const journeyCourses = byId("journey-courses");
-const yearButtons = years.map((year, index) => {
-  const number = index + 1;
-  const yearSemesters = semesters.map((semester, i) => ({ ...semester, number: i + 1 })).filter((semester) => semester.year === number);
-  const node = button("year-button", undefined, () => selectYear(number));
-  node.setAttribute("aria-controls", "journey-panel");
-  const numbers = yearSemesters.map((semester) => semester.number);
-  const range = numbers.length > 1 ? `Semesters ${numbers[0]}–${numbers.at(-1)}` : `Semester ${numbers[0]}`;
-  node.append(
-    element("small", null, range),
-    element("strong", null, `Year ${number}`),
-    element("span", null, year)
-  );
-  return node;
-});
-yearList.append(...yearButtons);
-
-function selectSemester(index) {
-  const semester = semesters[index];
-  [...semesterList.children].forEach((node) => {
-    node.setAttribute("aria-pressed", String(Number(node.dataset.index) === index));
+document.querySelectorAll("[data-cs-id]").forEach(link => {
+  link.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    showCourse(link.dataset.csId);
   });
-  byId("semester-label").textContent = `Year ${semester.year} · Semester ${index + 1}`;
-  byId("semester-title").textContent = semester.title;
-  byId("semester-credits").textContent = creditLabel(semester.credits);
-  byId("semester-summary").textContent = semester.summary;
-  journeyCourses.replaceChildren(...semester.courses.map((id) => (
-    courseTile(records.get(id), "course-tile", () => showCourse(id), true)
-  )));
-}
-
-function selectYear(year) {
-  yearButtons.forEach((node, index) => node.setAttribute("aria-pressed", String(index + 1 === year)));
-  semesterList.replaceChildren();
-  semesters.forEach((semester, index) => {
-    if (semester.year !== year) return;
-    const node = button("pill", `Semester ${index + 1}`, () => selectSemester(index));
-    node.dataset.index = index;
-    semesterList.append(node);
-  });
-  selectSemester(semesters.findIndex((semester) => semester.year === year));
-}
-selectYear(1);
-
-
-const planBody = byId("plan-body");
-semesters.forEach((semester) => {
-  const row = element("tr");
-  const header = element("th", null, `Semester ${semester.number}`);
-  header.scope = "row";
-  header.append(element("small", null, `Year ${semester.year}`));
-  const courseCell = element("td");
-  const courseList = element("div", "table-courses");
-  semester.courses.forEach((id) => courseList.append(courseLink(id)));
-  courseCell.append(courseList);
-  row.append(header, courseCell, element("td", null, creditLabel(semester.credits)));
-  planBody.append(row);
 });
 
 const electiveIds = Object.values(electiveAreas).flat().sort();

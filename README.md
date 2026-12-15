@@ -50,3 +50,6 @@ CS 360 Research Methods in Computing is in Semester 4 and ISLM 101 Islamic Cultu
 
 ## Information Systems · 13 December 2026
 Business catalogue numbers are shown alongside provisional codes in the study plan. See IS_Business_Courses.csv. All Business courses use provisional BUS codes. Upload the IS pages, program guide and IS CSV files together. STAT 330 replaces MATH 320 in Semester 5. ARAB 101 is in Semester 3. BUS 201 is in Semester 4, before or concurrent with BUS 310. Business Intelligence and Digital Transformation. 130 credits with 87 before placement. Two different IS electives and one business elective. Replace the home page, both IS pages, IS guide, and all IS_ CSV files together.
+
+## Shared study plan · 15 December 2026
+Use the same study plan for Computer Science, Information Systems and future programs, including Cybersecurity and Health Informatics. Load styles.css followed by study-plan.css and defer study-plan.js. Copy the .iyears group and the adjacent .igrid from computer-science.html. Set data-yr on each semester card, link each course to its own catalogue and replace the CS dialog handler with the program's own course preview. Keep All years selected by default. Show semester totals, course credits and any summer registration in the relevant card.

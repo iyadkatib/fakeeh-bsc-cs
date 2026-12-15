@@ -1,9 +1,5 @@
 (()=>{
  const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
- all('[data-year]').forEach(b=>b.onclick=()=>{
-   all('[data-year]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-   all('[data-yr]').forEach(t=>t.hidden=b.dataset.year!=='0'&&b.dataset.year!==t.dataset.yr);
- });
  const d=$('#peek'),stack=[];
  if(d&&d.showModal){
   function show(id){
