@@ -1,14 +1,14 @@
 ﻿Business catalogue no.,Provisional code,Business Department title,Credits,IS semester,IS role,Prerequisites in IS
-5,MGMT 101,Management & Organizations,4,2,Business core,None
-12,OPS 201,Operations & Supply Chain Management,3,4,Business core,MGMT 101
-25,MATH 310,Decision Modelling & Management Science,3,4,Applied mathematics,"MATH 120, MATH 230 + prior or concurrent OPS 201"
-7,ACCT 101,Financial Accounting,3,5,Business core,None
-19,FIN 301,Principles of Finance,3,7,Business core,ACCT 101
-23,SCM 403,Demand and Inventory Planning,3,8,Elective,"OPS 201, STAT 320"
-28,HCM 401,Healthcare Operations Management,3,8,Elective,"OPS 201, MATH 310, ACCT 101"
-29,SCM 401,Procurement and Strategic Sourcing,3,8,Elective,"OPS 201, ACCT 101"
-32,MGMT 402,Innovation Management,3,8,Elective,"MGMT 101, OPS 201"
-38,SCM 402,Logistics and Distribution Management,3,8,Elective,"OPS 201, MATH 310"
-40,MGMT 401,Strategic Management,3,8,Elective,"MGMT 101, OPS 201, FIN 301"
-42,MGMT 403,Enterprise and Entrepreneurship,3,8,Elective,"MGMT 101, FIN 301"
-55,OPS 401,Quality Management,3,8,Elective,"OPS 201, STAT 220"
+5,BUS 101,Management & Organizations,4,2,Business core,None
+12,BUS 201,Operations & Supply Chain Management,3,4,Business core,BUS 101
+25,BUS 310,Decision Modelling & Management Science,3,4,Applied mathematics,"MATH 120, MATH 230 + prior or concurrent BUS 201"
+7,BUS 102,Financial Accounting,3,5,Business core,None
+19,BUS 301,Principles of Finance,3,7,Business core,BUS 102
+23,BUS 406,Demand and Inventory Planning,3,8,Elective,"BUS 201, STAT 320"
+28,BUS 407,Healthcare Operations Management,3,8,Elective,"BUS 201, BUS 310, BUS 102"
+29,BUS 404,Procurement and Strategic Sourcing,3,8,Elective,"BUS 201, BUS 102"
+32,BUS 402,Innovation Management,3,8,Elective,"BUS 101, BUS 201"
+38,BUS 405,Logistics and Distribution Management,3,8,Elective,"BUS 201, BUS 310"
+40,BUS 401,Strategic Management,3,8,Elective,"BUS 101, BUS 201, BUS 301"
+42,BUS 403,Enterprise and Entrepreneurship,3,8,Elective,"BUS 101, BUS 301"
+55,BUS 408,Quality Management,3,8,Elective,"BUS 201, STAT 220"

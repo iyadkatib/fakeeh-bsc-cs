@@ -5,14 +5,14 @@ IS electives,IS 462,Process Mining and Automation,7 or 8,3,"IS 210, IS 320",IS d
 IS electives,IS 463,Digital Commerce and Platforms,7 or 8,3,"IS 230, IS 310",IS department proposal
 IS electives,IS 464,IT Audit and Assurance,8,3,"IS 310, IS 330",IS department proposal
 IS electives,IS 465,Digital Government and Service Design,7 or 8,3,"IS 210, IS 240",IS department proposal
-IS electives,IS 466,Supply Chain Information Systems,8,3,"OPS 201, IS 330, IS 320",IS department proposal
+IS electives,IS 466,Supply Chain Information Systems,8,3,"BUS 201, IS 330, IS 320",IS department proposal
 IS electives,IS 467,Digital Products and User Experience,7 or 8,3,"IS 230, IS 240",IS department proposal
 IS electives,IS 490,Selected Topics in Information Systems,7 or 8,3,IS 390,IS department proposal
-Business elective,HCM 401,Healthcare Operations Management,8,3,"OPS 201, MATH 310, ACCT 101","Business portfolio, catalogue no. 28 • provisional code"
-Business elective,MGMT 401,Strategic Management,8,3,"MGMT 101, OPS 201, FIN 301","Business portfolio, catalogue no. 40 • provisional code"
-Business elective,MGMT 402,Innovation Management,8,3,"MGMT 101, OPS 201","Business portfolio, catalogue no. 32 • provisional code"
-Business elective,MGMT 403,Enterprise and Entrepreneurship,8,3,"MGMT 101, FIN 301","Business portfolio, catalogue no. 42 • provisional code"
-Business elective,OPS 401,Quality Management,8,3,"OPS 201, STAT 220","Business portfolio, catalogue no. 55 • provisional code"
-Business elective,SCM 401,Procurement and Strategic Sourcing,8,3,"OPS 201, ACCT 101","Business portfolio, catalogue no. 29 • provisional code"
-Business elective,SCM 402,Logistics and Distribution Management,8,3,"OPS 201, MATH 310","Business portfolio, catalogue no. 38 • provisional code"
-Business elective,SCM 403,Demand and Inventory Planning,8,3,"OPS 201, STAT 320","Business portfolio, catalogue no. 23 • provisional code"
+Business elective,BUS 401,Strategic Management,8,3,"BUS 101, BUS 201, BUS 301","Business portfolio, catalogue no. 40 • provisional code"
+Business elective,BUS 402,Innovation Management,8,3,"BUS 101, BUS 201","Business portfolio, catalogue no. 32 • provisional code"
+Business elective,BUS 403,Enterprise and Entrepreneurship,8,3,"BUS 101, BUS 301","Business portfolio, catalogue no. 42 • provisional code"
+Business elective,BUS 404,Procurement and Strategic Sourcing,8,3,"BUS 201, BUS 102","Business portfolio, catalogue no. 29 • provisional code"
+Business elective,BUS 405,Logistics and Distribution Management,8,3,"BUS 201, BUS 310","Business portfolio, catalogue no. 38 • provisional code"
+Business elective,BUS 406,Demand and Inventory Planning,8,3,"BUS 201, STAT 320","Business portfolio, catalogue no. 23 • provisional code"
+Business elective,BUS 407,Healthcare Operations Management,8,3,"BUS 201, BUS 310, BUS 102","Business portfolio, catalogue no. 28 • provisional code"
+Business elective,BUS 408,Quality Management,8,3,"BUS 201, STAT 220","Business portfolio, catalogue no. 55 • provisional code"
