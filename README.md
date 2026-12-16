@@ -2,7 +2,7 @@
 
 College of Business, Technology & Innovation, Soliman Fakeeh University
 
-Website revision: 13 December 2026
+Website revision: 16 December 2026
 CS curriculum revision: 25 November 2026
 
 ## Upload to GitHub Pages
@@ -53,3 +53,14 @@ Business catalogue numbers are shown alongside provisional codes in the study pl
 
 ## Shared study plan · 15 December 2026
 Use the same study plan for Computer Science, Information Systems and future programs, including Cybersecurity and Health Informatics. Load styles.css followed by study-plan.css and defer study-plan.js. Copy the .iyears group and the adjacent .igrid from computer-science.html. Set data-yr on each semester card, link each course to its own catalogue and replace the CS dialog handler with the program's own course preview. Keep All years selected by default. Show semester totals, course credits and any summer registration in the relevant card.
+
+## Course map for future programs
+Use the Information Systems #course-map section and its adjacent #map-data JSON as the starting point for Cybersecurity and Health Informatics. Include styles.css, course-map.css and deferred course-map.js once. The module reads local JSON and works on GitHub Pages without a server API. Supply categories, semesters (year, credits, ordered course keys) and courses (code, name, category, slug, prerequisites and together arrays). Place same-term pairs next to one another. Use note for registration instructions, requiresTerms for placement eligibility and choices for each elective slot. Include the available electives as course records. Handle the course-preview event in the program's catalogue script to open the course identified by event.detail. Update the map data when changing a curriculum.
+
+## Teaching and assessment update · December 2026
+
+The CS and IS program menus link to teaching plans and potential partners. Both the course previews and specification pages include the review. The two programs share teaching.css and teaching.js. Load both files when adding future programs. Use a unique program-specific course identifier when combining lists. BUS 401 has different meanings in the two existing programs.
+
+The PDF teaching guide and the two CSV exports per program are proposals for faculty review. They supplement the original program documents. No credits, prerequisites, study plan, accreditation mapping or Business Department specifications were changed. The 13 IS business offerings await departmental material. Islamic Culture has no assigned reading.
+
+To publish, upload the extracted contents at the same level as index.html. Preserve all filenames and folders, including the logo, data files and stylesheets.

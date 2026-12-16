@@ -1,0 +1,16 @@
+#course-map [data-category="business"]{--course-color:#ffe8b8;--course-ink:#693900}
+#course-map [data-category="quant"]{--course-color:#d9f2df;--course-ink:#164631}
+#course-map .map-course{line-height:1.18;overflow-wrap:anywhere}
+#course-map .map-course .course-code{margin-bottom:3px}
+#course-map .map-course:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+#course-map .map-course.is-related{box-shadow:inset 0 0 0 2px #157288}
+#course-map .map-edge.paired{stroke:#914576;stroke-dasharray:4 2;stroke-width:2.5}
+#course-map .legend-edge.paired{border-bottom:2px dashed #914576}
+#course-map .map-choices{margin:0 13px 12px;background:var(--light);border-radius:9px;padding:9px 12px;font-size:.85rem}
+#course-map .map-choices summary{color:var(--teal);font-weight:700;cursor:pointer}
+#slot-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0 3px}
+#slot-choices label{font-weight:600;min-width:0}
+#slot-choices select{display:block;margin-top:4px;width:100%;background:white;border:1px solid var(--line);padding:7px;border-radius:6px;color:var(--ink);font:inherit;font-weight:400}
+#map-clear{flex-shrink:0}
+#map-focus{line-height:1.55}
+@media(max-width:840px){#slot-choices{grid-template-columns:1fr}.map-footer{flex-wrap:wrap}}

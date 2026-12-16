@@ -1,0 +1,100 @@
+/* Shared course plans and collaboration proposals */
+.masthead nav{row-gap:9px}
+.masthead .brand{flex-shrink:0}
+.ed-program,.ed-plan,.ed-read{overflow-wrap:anywhere;min-width:0}
+.ed-program h3{font-size:1.14rem;line-height:1.2;letter-spacing:-.025em;margin:5px 0 9px}
+.ed-program h4{font-size:.97rem;line-height:1.35;margin:14px 0 4px;color:var(--deep)}
+.ed-program p,.ed-plan p,.ed-read p{color:var(--muted);font-size:.92rem;line-height:1.55}
+.ed-program small,.ed-top>span{font-size:.76rem;color:var(--teal);font-weight:750}
+.ed-steps,.ed-uni,.ed-pairs{display:grid;gap:14px}
+.ed-steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ed-steps article,.ed-uni article,.ed-fold,.ed-plan,.ed-dist{border:1px solid var(--line);border-radius:14px;background:#fff}
+.ed-steps article{padding:18px;border-top:4px solid var(--teal)}
+.ed-steps article small,.ed-uname small{text-transform:uppercase;letter-spacing:.08em}
+.ed-steps article p{font-size:.9rem}
+.ed-finder{display:grid;grid-template-columns:1fr 1.18fr;gap:15px 24px;align-items:center;margin:18px 0;padding:clamp(17px,2.4vw,30px);background:#063642;color:white;border-radius:var(--radius)}
+.ed-finder h3{font-size:1.45rem;margin:0 0 4px}
+.ed-finder p,.ed-finder label{color:#d2edf3}
+.ed-field,.ed-uni article>div{min-width:0}
+.ed-field label{display:block;font-size:.8rem;font-weight:700;margin-bottom:5px}
+.ed-field>div{display:flex;gap:8px;flex-wrap:wrap}
+.ed-field select,#ed-go{border:0;border-radius:9px;font-size:.9rem;padding:12px}
+.ed-field select{flex:1;min-width:0;width:100%;color:var(--ink);background:white}
+#ed-go{display:flex;align-items:center;justify-content:center;color:var(--deep);background:#bfe9e9;font-weight:750;text-decoration:none}
+#ed-go:hover{background:#e3fafa}
+.ed-links,.ed-downloads,.ed-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.ed-links a,.ed-downloads a{font-size:.85rem;font-weight:690;overflow-wrap:anywhere}
+.ed-finder .ed-links{grid-column:1/-1;border-top:1px solid #48707a;padding-top:14px}
+.ed-finder .ed-links a{color:#d5f6fb}
+.ed-downloads{margin:18px 0;padding:14px 18px;border-radius:12px;background:#e6f1f4;font-size:.91rem}
+.ed-fold{margin:10px 0;overflow:hidden}
+.ed-fold>summary,.disclosure .ed-fold>summary{padding:13px 17px;font-size:.95rem;font-weight:730;color:var(--deep)}
+.ed-fold[open]>summary,.ed-fold>summary:hover{background:#eef6f9}
+.ed-fold>div{padding:10px 17px 16px}
+.ed-fold p+p,.ed-program .ed-fold .ed-links,.ed-read p+p{margin-top:9px}
+.ed-pairs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:25px}
+.ed-pairs h4{margin-top:5px}
+.ed-uni{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:16px}
+.ed-uni article{display:flex;flex-direction:column;overflow:hidden}
+.ed-uni article>div{padding:19px}
+.ed-uni article>div:last-child{display:flex;flex-direction:column;flex:auto}
+.ed-uname{background:#dff1f1;border-top:4px solid #087587}
+.ed-uni article:nth-child(2) .ed-uname{background:#e7eef9;border-color:#396489}
+.ed-uni article:nth-child(3) .ed-uname{background:#eeeaf7;border-color:#72528a}
+.ed-uni .ed-uname h3{font-size:1.27rem;min-height:2.4em}
+.ed-uni article>div>.ed-entry{font-weight:650;padding:16px 0;margin-bottom:auto;color:var(--deep)}
+.ed-uni article>div:last-child .ed-links{border-top:1px solid var(--line);padding-top:13px}
+.ed-plan{padding:16px;margin:12px 0 16px}
+.ed-top{justify-content:space-between;margin:0 0 9px}
+.ed-top h4,.ibody .ed-top h4,.course-readings .ed-top h4{font-size:1rem;color:var(--deep);margin:0}
+.ed-top span{padding:4px 9px;border-radius:6px;background:#e5f2f6}
+.ed-task,.ed-program .ed-task{padding:12px 14px;background:#eef6f9;border-radius:8px;margin:12px 0}
+.ed-task p+p{margin-top:6px}
+.ed-plan strong,.ed-read strong{color:var(--deep)}
+.ed-dist{margin-top:14px;overflow:hidden;border-radius:10px}
+.ed-row{display:grid;grid-template-columns:3.4em 1.06fr 1.55fr;padding:12px;align-items:start;gap:8px;font-size:.88rem}
+.ed-row+.ed-row{border-top:1px solid var(--line)}
+.ed-row:nth-child(even){background:#f8fafb}
+.ed-row p,.ibody .ed-row p,.spec-entry .ed-row p{font-size:.85rem;line-height:1.45}
+.ed-weight{font-size:1.05rem;color:var(--teal);font-variant-numeric:tabular-nums}
+.ed-row small{display:block;color:var(--muted);margin-top:3px;font-size:.78rem}
+.ed-row span{font-weight:720}
+.ed-row .mode-G,.ed-pairs .mode-G{color:#0a6658}
+.ed-row .mode-S,.ed-pairs .mode-S{color:#305a85}
+.ed-row .mode-H,.ed-pairs .mode-H{color:#855005}
+.ed-row .mode-M,.ed-pairs .mode-M{color:#714082}
+.ed-plan p.ed-total{margin:8px 0 12px;color:var(--deep);font-weight:680;font-size:.84rem}
+.ed-plan .ed-fold{border-radius:9px;margin-bottom:0}
+.ed-plan .ed-fold>summary{font-size:.88rem;padding:10px}
+.ed-split{margin:10px 0;font-size:.88rem}
+.ed-split>div{display:grid;grid-template-columns:3.25em 1fr;padding:6px 0;border-top:1px solid var(--line)}
+.ed-split dt{font-weight:750;color:var(--teal)}
+.ed-read{margin:12px 0 16px;padding:15px}
+.ed-source{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.ed-source small{font-size:.8rem;color:var(--muted)}
+.ed-source .ed-links{margin-top:5px}
+dialog .ed-row{grid-template-columns:3.1em 1fr}
+dialog .ed-row p{grid-column:2}
+@media(max-width:990px){
+ .ed-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ed-uni{grid-template-columns:1fr}
+ .ed-uni article{display:grid;grid-template-columns:minmax(195px,30%) 1fr}
+ .ed-uni .ed-uname h3{min-height:0}
+ .ed-finder{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+ .ed-steps,.ed-pairs,.ed-uni article{grid-template-columns:1fr}
+ .ed-row{grid-template-columns:3.1em minmax(0,1fr);padding:10px}
+ .ed-row p{grid-column:2}
+ .ed-plan,.ed-read,.ed-fold>div{padding:10px}
+ .ed-plan .ed-task{padding:9px}
+ .ed-top h4,.ed-top span{max-width:100%}
+ .ed-field>div{display:grid;grid-template-columns:1fr}
+ .ed-plan .ed-fold>div{padding:8px}
+ .masthead .brand{flex-shrink:1}
+}
+@media print{
+ .ed-finder,.ed-downloads{display:none}
+ .ed-steps,.ed-uni,.ed-pairs{grid-template-columns:1fr 1fr}
+ .ed-uni article,.ed-row,.ed-task,.ed-read{break-inside:avoid}
+}

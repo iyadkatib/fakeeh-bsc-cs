@@ -122,15 +122,11 @@ function showCourse(id) {
     if(course.facilities) {
       content.push(element("h3", null, "Lab and software requirements"), element("p", null, course.facilities.lab), element("p", null, course.facilities.software));
     }
-    const textbook = textbooks[id];
-    if (textbook) {
-      const book = externalLink(textbook.url, textbook.title);
-      book.dir = "auto";
-      const citation = element("p");
-      citation.append(book, ` · ${textbook.citation}`);
-      content.push(element("h3", null, "Suggested textbook"), citation);
-    } else if (course.textbookStatus) {
-      content.push(element("h3", null, "Suggested textbook"), element("p", null, course.textbookStatus));
+    const guide = byId("guide-" + course.anchor);
+    if (guide) content.push(guide.content.cloneNode(true));
+    else if (textbooks[id]) {
+      const textbook = textbooks[id];
+      content.push(element("h3", null, "Suggested textbook"), externalLink(textbook.url, textbook.title));
     }
     const spec = element("a", "dialog-link", "Open course specification");
     spec.href = `./course-specifications.html#${course.anchor}`;

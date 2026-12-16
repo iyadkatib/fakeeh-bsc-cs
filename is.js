@@ -10,6 +10,7 @@
     d.scrollTop=0;
     $('.dialog-close').focus({preventScroll:true});
   }
+  document.addEventListener('course-preview',e=>{stack.push(e.detail);show(e.detail)});
   document.addEventListener('click',ev=>{
    const a=ev.target.closest('a[data-course]');
    if(!a||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey)return;
@@ -31,6 +32,7 @@
   f.oninput=filter;filter();
   const go=()=>{let x=document.getElementById(location.hash.slice(1));if(x&&x.classList.contains('ispec')){f.value='';filter();x.scrollIntoView()}};
   window.addEventListener('hashchange',go);
+  document.addEventListener('course-preview',e=>{stack.push(e.detail);show(e.detail)});
   document.addEventListener('click',e=>{if(e.target.closest('a[data-course]')){f.value='';filter()}});
   go();
  }

@@ -6334,7 +6334,7 @@ const curriculum = {
     "CS 102": {
       "title": "Python Object-Oriented Programming",
       "citation": "Steven F. Lott and Dusty Phillips · Packt · 5th ed. · 2025",
-      "url": "https://www.oreilly.com/library/view/python-object-oriented-programming/9781836642596/"
+      "url": "https://www.packtpub.com/en-us/product/python-object-oriented-programming-9781836642596"
     },
     "MATH 120": {
       "title": "Introduction to Linear Algebra",
@@ -6369,7 +6369,7 @@ const curriculum = {
     "CS 230": {
       "title": "Database Systems: Design, Implementation, & Management",
       "citation": "Carlos Coronel and Steven Morris · Cengage · 15th ed. · © 2027 (released 2026)",
-      "url": "https://www.cengage.com/c/new-edition/9798214410241/"
+      "url": "https://www.cengage.com/c/database-systems-design-implementation-management-15e-coronel-morris/9798214410241"
     },
     "ISLM 101": null,
     "CS 220": {
@@ -6400,7 +6400,7 @@ const curriculum = {
     "CS 310": {
       "title": "Operating System Concepts",
       "citation": "Abraham Silberschatz, Peter B. Galvin, and Greg Gagne · Wiley · 10th ed. · 2018",
-      "url": "https://www.wiley.com/en-us/operating-system-concepts-10th-edition-p-9781119320913"
+      "url": "https://os-book.com/OS10/"
     },
     "CS 320": {
       "title": "Programming Language Pragmatics",
@@ -6420,7 +6420,7 @@ const curriculum = {
     "CS 350": {
       "title": "Interaction Design: Beyond Human–Computer Interaction",
       "citation": "Yvonne Rogers, Helen Sharp, and Jennifer Preece · Wiley · 6th ed. · 2023",
-      "url": "https://www.wiley-vch.de/de/fachgebiete/computer-und-informatik/interaction-design-978-1-119-90109-9"
+      "url": "https://www.wiley.com/en-us/interaction-design-beyond-human-computer-interaction-6th-edition-p-9781119901099"
     },
     "CS 390": {
       "title": "Business Communication Today",
@@ -6445,7 +6445,7 @@ const curriculum = {
     "BUS 401": {
       "title": "Project Management: A Systems Approach to Planning, Scheduling, and Controlling",
       "citation": "Harold Kerzner · Wiley · 14th ed. · 2025",
-      "url": "https://www.wiley-vch.de/en/areas-interest/engineering/project-management-978-1-394-29003-1"
+      "url": "https://www.wiley.com/en-gb/project-management-a-systems-approach-to-planning-scheduling-and-controlling-14th-edition-p-9781394290031"
     },
     "CS 410": {
       "title": "Designing Software Architectures: A Practical Approach",
@@ -6470,7 +6470,7 @@ const curriculum = {
     "CS 451": {
       "title": "Fundamentals of Data Engineering: Plan and Build Robust Data Systems",
       "citation": "Joe Reis and Matt Housley · O’Reilly · 1st ed. · 2022",
-      "url": "https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/"
+      "url": "https://www.oreilly.com/library/view/fundamentals-of-data-engineering/9781098108298/"
     },
     "CS 452": {
       "title": "Python Data Science Handbook",
@@ -6493,9 +6493,9 @@ const curriculum = {
       "url": "https://www.pearson.com/en-us/subject-catalog/p/cloud-computing-concepts-technology-and-architecture-second-edition/P200000009788/9780138052188"
     },
     "CS 456": {
-      "title": "Alice and Bob Learn Secure Coding",
-      "citation": "Tanya Janca · Wiley · 1st ed. · © 2025",
-      "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781394277179"
+      "title": "Secure by Design",
+      "citation": "Dan Bergh Johnsson, Daniel Deogun and Daniel Sawano · Manning · 2019",
+      "url": "https://www.manning.com/books/secure-by-design"
     },
     "CS 457": {
       "title": "Mastering Blockchain",
@@ -6510,7 +6510,7 @@ const curriculum = {
     "CS 459": {
       "title": "Introduction to UAV Systems",
       "citation": "Paul G. Fahlstrom, Thomas J. Gleason, and Mohammad H. Sadraey · Wiley · 5th ed. · 2022",
-      "url": "https://www.wiley-vch.de/en/areas-interest/engineering/mechanical-engineering-10me/aeronautic-aerospace-engineering-10me7/introduction-to-uav-systems-978-1-119-80261-7"
+      "url": "https://www.wiley.com/en-us/introduction-to-uav-systems-5th-edition-p-9781119802624"
     },
     "CS 460": {
       "title": "Applying Artificial Intelligence in Cybersecurity Analytics and Cyber Threat Detection",
@@ -6524,13 +6524,13 @@ const curriculum = {
     },
     "CS 462": {
       "title": "A First Introduction to Quantum Computing and Information",
-      "citation": "Bernard Zygelman · Springer · 2nd ed. · 2024",
+      "citation": "Bernard Zygelman · Springer · 2nd ed. · © 2025",
       "url": "https://link.springer.com/book/10.1007/978-3-031-66425-0"
     },
     "CS 463": {
       "title": "Internet of Things A to Z: Technologies and Applications",
       "citation": "Qusay F. Hassan (ed.) · Wiley · 2nd ed. · 2025",
-      "url": "https://www.wiley-vch.de/en/areas-interest/engineering/internet-of-things-a-to-z-978-1-394-28046-9"
+      "url": "https://www.wiley.com/en-us/internet-of-things-a-to-z-technologies-and-applications-2nd-edition-p-9781394280490"
     },
     "CS 464": {
       "title": "Hands-On Large Language Models: Language Understanding and Generation",
@@ -6549,8 +6549,8 @@ const curriculum = {
     },
     "CS 360": {
       "title": "Researching Information Systems and Computing",
-      "citation": "Briony J. Oates, Marie Griffiths and Rachel McLean · Sage · 2nd ed. · 2026 publisher release",
-      "url": "https://www.sagepub.com/shop/buy-a-book/researching-information-systems-and-computing-2-272083"
+      "citation": "Briony J. Oates, Marie Griffiths and Rachel McLean · SAGE · 3rd ed. · 2025",
+      "url": "https://www.sagepub.com/shop/buy-a-book/researching-information-systems-and-computing-3-288230"
     },
     "MATH 340": {
       "title": "Applied Numerical Methods with MATLAB for Engineers and Scientists",
@@ -6564,7 +6564,7 @@ const curriculum = {
     },
     "CS 466": {
       "title": "Bioinformatics Algorithms: An Active Learning Approach",
-      "citation": "Phillip Compeau and Pavel Pevzner · Active Learning Publishers · 3rd ed.",
+      "citation": "Phillip Compeau and Pavel Pevzner · Active Learning Publishers · 3rd ed. · 2018",
       "url": "https://www.bioinformaticsalgorithms.org/product-page/bioinformatics-algorithms-3rd-edition"
     },
     "CS 467": {
